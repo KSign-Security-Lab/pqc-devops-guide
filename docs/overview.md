@@ -9,3 +9,17 @@ call itself. Applications, build pipelines and operations all need to know
 which cryptography is in use, what it costs, and who decided to change it.
 This guide describes how a DevOps organisation can run that transition as a
 repeatable, verifiable process.
+
+## Scope
+
+In scope:
+
+- An algorithm-neutral API boundary between application code and crypto libraries.
+- A staged transition process that can run inside CI.
+- Resource profiling of PQC implementations on target hardware.
+- Evidence that links each change to a requirement and a verification result.
+
+Not in scope:
+
+- Designing or implementing new cryptographic primitives.
+- Certification or conformance claims against any standard.
