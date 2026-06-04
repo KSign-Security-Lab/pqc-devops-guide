@@ -10,3 +10,9 @@ algorithm on one platform, the unit we profile and reason about.
 
 **SDC** — The standardised crypto API that applications call instead of a
 specific library.
+
+**Crypto-agility** — The ability to change algorithms or implementations
+without rewriting the application code that uses them.
+
+**Provider** — A cryptographic library (OpenSSL, liboqs, ...) that performs
+operations behind the SDC API.
