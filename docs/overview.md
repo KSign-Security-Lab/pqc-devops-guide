@@ -23,3 +23,12 @@ Not in scope:
 
 - Designing or implementing new cryptographic primitives.
 - Certification or conformance claims against any standard.
+
+## Stakeholders
+
+| Role | Interest |
+|:--|:--|
+| Application developers | Stable API, minimal code churn |
+| DevOps / platform team | Pipelines that detect and validate crypto changes |
+| Security team | Algorithm choices, migration priority, evidence |
+| Operations | Resource impact on deployed hardware |
