@@ -32,3 +32,10 @@ Not in scope:
 | DevOps / platform team | Pipelines that detect and validate crypto changes |
 | Security team | Algorithm choices, migration priority, evidence |
 | Operations | Resource impact on deployed hardware |
+
+## Concern areas
+
+1. **Crypto-agility** — API boundary and legacy-call mapping.
+2. **CI integration** — where the transition runs and how it is triggered.
+3. **PIU and resources** — profiling and load prediction.
+4. **Trust and governance** — evidence and lifecycle decisions.
