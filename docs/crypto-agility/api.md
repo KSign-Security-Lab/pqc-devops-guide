@@ -14,3 +14,10 @@ performs it. Application code never includes a provider header.
 | KDF | HKDF extract-and-expand |
 | Signature | keypair, sign, verify |
 | KEM | keypair, encapsulate, decapsulate |
+
+## Algorithm identifiers
+
+Identifiers are constants named `SDC_ALG_<NAME>` where `<NAME>` is the
+upper-case algorithm name with punctuation replaced by `_`, for example
+`SDC_ALG_AES_256_GCM` and `SDC_ALG_ML_KEM_768`. Values are never reused;
+new algorithms are appended.
