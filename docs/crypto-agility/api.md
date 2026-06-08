@@ -31,3 +31,9 @@ Every call returns a status code. Draft set:
 - `BUFFER_TOO_SMALL` — the required size is written back
 - `AUTH_FAILED` / `VERIFY_FAILED` — the data is bad
 - `NO_PROVIDER` — nothing available can perform the operation
+
+## Provider selection
+
+A context holds an ordered list of providers. For each call the first
+provider that supports the algorithm is used. The default order is set at
+build time and can be overridden at run time without recompiling.
