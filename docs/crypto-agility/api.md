@@ -21,3 +21,13 @@ Identifiers are constants named `SDC_ALG_<NAME>` where `<NAME>` is the
 upper-case algorithm name with punctuation replaced by `_`, for example
 `SDC_ALG_AES_256_GCM` and `SDC_ALG_ML_KEM_768`. Values are never reused;
 new algorithms are appended.
+
+## Errors
+
+Every call returns a status code. Draft set:
+
+- `OK`
+- `INVALID_ARGUMENT` — wrong length, NULL pointer, unknown algorithm
+- `BUFFER_TOO_SMALL` — the required size is written back
+- `AUTH_FAILED` / `VERIFY_FAILED` — the data is bad
+- `NO_PROVIDER` — nothing available can perform the operation
