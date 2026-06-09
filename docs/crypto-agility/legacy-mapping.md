@@ -14,3 +14,12 @@ recognise such a call and which SDC operation replaces it.
 | `EVP_PKEY_derive` (HKDF) | KDF | |
 | `EVP_DigestSign` / `EVP_DigestVerify` | Signature | |
 | `RSA_public_encrypt` (key transport) | KEM | replaced by KEM, not mapped 1:1 |
+
+## Java (JCA)
+
+| Legacy call | SDC family |
+|:--|:--|
+| `Cipher.getInstance("AES/GCM/NoPadding")` | AEAD |
+| `MessageDigest.getInstance("SHA-256")` | Hash |
+| `Signature.getInstance("SHA256withECDSA")` | Signature |
+| `KeyAgreement.getInstance("ECDH")` | KEM (via hybrid, later) |
