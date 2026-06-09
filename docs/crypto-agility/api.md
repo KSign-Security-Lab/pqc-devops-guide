@@ -43,3 +43,10 @@ build time and can be overridden at run time without recompiling.
 Output buffers are passed with an in/out length. If the buffer is too small
 the call fails with `BUFFER_TOO_SMALL` and writes the required length, so a
 caller can query sizes before allocating.
+
+## Open questions
+
+- Should a provider be allowed to implement only part of an algorithm
+  (for example sign but not key generation)?
+- Do we need streaming hash in v0?
+- How are keys encoded so they move between providers?
