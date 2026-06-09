@@ -37,3 +37,9 @@ Every call returns a status code. Draft set:
 A context holds an ordered list of providers. For each call the first
 provider that supports the algorithm is used. The default order is set at
 build time and can be overridden at run time without recompiling.
+
+## Buffers
+
+Output buffers are passed with an in/out length. If the buffer is too small
+the call fails with `BUFFER_TOO_SMALL` and writes the required length, so a
+caller can query sizes before allocating.
