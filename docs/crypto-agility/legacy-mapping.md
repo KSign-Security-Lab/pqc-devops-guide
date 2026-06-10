@@ -13,7 +13,7 @@ recognise such a call and which SDC operation replaces it.
 | `EVP_Digest` / `EVP_DigestInit_ex` | Hash | |
 | `EVP_PKEY_derive` (HKDF) | KDF | |
 | `EVP_DigestSign` / `EVP_DigestVerify` | Signature | |
-| `RSA_public_encrypt` (key transport) | KEM | replaced by KEM, not mapped 1:1 |
+| `RSA_public_encrypt` (key transport) | KEM | replaced by a KEM; not mapped 1:1 |
 
 ## Java (JCA)
 
