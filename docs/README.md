@@ -7,5 +7,7 @@ each document states its own status at the top.
 |:--|:--|
 | [Overview](./overview.md) | draft |
 | [Glossary](./glossary.md) | draft |
+| [Algorithm-neutral API](./crypto-agility/api.md) | draft |
+| [Legacy mapping](./crypto-agility/legacy-mapping.md) | draft |
 
 More drafts will be listed here as they are started.
