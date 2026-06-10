@@ -23,3 +23,19 @@ recognise such a call and which SDC operation replaces it.
 | `MessageDigest.getInstance("SHA-256")` | Hash |
 | `Signature.getInstance("SHA256withECDSA")` | Signature |
 | `KeyAgreement.getInstance("ECDH")` | KEM (via hybrid, later) |
+
+## Rule format
+
+```yaml
+id: openssl-aes-gcm-encrypt
+language: c
+match:
+  call: EVP_EncryptInit_ex
+  args:
+    cipher: EVP_aes_256_gcm
+replace:
+  family: aead
+  algorithm: SDC_ALG_AES_256_GCM
+  operation: encrypt
+severity: info
+```
