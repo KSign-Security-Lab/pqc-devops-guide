@@ -50,3 +50,6 @@ caller can query sizes before allocating.
   (for example sign but not key generation)?
 - Do we need streaming hash in v0?
 - How are keys encoded so they move between providers?
+
+- Hybrid KEMs (classical + PQC) are **out of scope for v0**; revisit once the
+  single-algorithm API is stable.
