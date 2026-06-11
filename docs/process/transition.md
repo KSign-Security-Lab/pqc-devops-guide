@@ -39,3 +39,8 @@ A stage may be re-run; each run produces a new record.
 
 A failed stage stops the sequence. The change set is rolled back to the
 output of the last passed stage, and the failure record is kept as evidence.
+
+## Evidence
+
+Each stage emits one evidence record on exit (pass or fail). The record format
+is defined in the evidence chaining draft.
