@@ -25,3 +25,12 @@ Stage names below are placeholders until the team agrees on them.
 | C | Change list | Patch set |
 | A | Patch set | Build artefacts |
 | V | Artefacts, PIU limits | Verification report |
+
+## States
+
+```text
+pending → running → passed → (next stage)
+               ↘ failed → rolled-back
+```
+
+A stage may be re-run; each run produces a new record.
