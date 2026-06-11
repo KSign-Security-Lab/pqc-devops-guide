@@ -15,3 +15,13 @@ Stage names below are placeholders until the team agrees on them.
 | C | Rewrite calls to the SDC API |
 | A | Apply the change to builds and deployments |
 | V | Prove the result works and meets resource limits |
+
+## Inputs and outputs
+
+| Stage | Input | Output |
+|:--|:--|:--|
+| D | Source tree, mapping rules | Inventory of crypto call sites |
+| R | Inventory, policy | Ordered change list |
+| C | Change list | Patch set |
+| A | Patch set | Build artefacts |
+| V | Artefacts, PIU limits | Verification report |
