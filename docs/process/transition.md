@@ -34,3 +34,8 @@ pending → running → passed → (next stage)
 ```
 
 A stage may be re-run; each run produces a new record.
+
+## Failure handling
+
+A failed stage stops the sequence. The change set is rolled back to the
+output of the last passed stage, and the failure record is kept as evidence.
