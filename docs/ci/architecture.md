@@ -18,3 +18,8 @@ past run can be reproduced.
 | Push to a feature branch | D and C on changed files |
 | Pull request | all stages |
 | Nightly schedule | full D over the whole repository |
+
+## Incremental analysis
+
+Only files changed since the merge base are scanned on push and pull
+request. A full scan runs nightly to catch rule updates.
