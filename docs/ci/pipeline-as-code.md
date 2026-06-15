@@ -15,3 +15,13 @@ jobs:
       stages: D,R,C,A,V
       rules: rules/
 ```
+
+## GitLab CI
+
+```yaml
+include:
+  - project: <group>/pqc-pipelines
+    file: transition.gitlab-ci.yml
+variables:
+  PQC_STAGES: "D,R,C,A,V"
+```
