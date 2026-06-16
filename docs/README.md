@@ -10,5 +10,7 @@ each document states its own status at the top.
 | [Algorithm-neutral API](./crypto-agility/api.md) | draft |
 | [Legacy mapping](./crypto-agility/legacy-mapping.md) | draft |
 | [Transition process](./process/transition.md) | draft |
+| [CI architecture](./ci/architecture.md) | draft |
+| [Pipeline-as-Code](./ci/pipeline-as-code.md) | draft |
 
 More drafts will be listed here as they are started.
