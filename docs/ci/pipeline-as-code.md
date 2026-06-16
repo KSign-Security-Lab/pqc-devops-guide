@@ -33,3 +33,8 @@ variables:
 | `push` | incremental D + C |
 | `pull_request` (opened, synchronize) | full stage sequence |
 | `tag` | V with release profile |
+
+## Open questions
+
+- Jenkins: shared library or container step only?
+- Where do stage results live when the CI system has no artifact store?
