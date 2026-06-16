@@ -17,7 +17,7 @@ past run can be reproduced.
 |:--|:--|
 | Push to a feature branch | D and C on changed files |
 | Pull request | all stages |
-| Nightly schedule | full D over the whole repository |
+| Nightly schedule | full D over the default branch |
 
 ## Incremental analysis
 
