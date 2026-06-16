@@ -25,3 +25,11 @@ include:
 variables:
   PQC_STAGES: "D,R,C,A,V"
 ```
+
+## Webhooks
+
+| Git event | Pipeline entry |
+|:--|:--|
+| `push` | incremental D + C |
+| `pull_request` (opened, synchronize) | full stage sequence |
+| `tag` | V with release profile |
