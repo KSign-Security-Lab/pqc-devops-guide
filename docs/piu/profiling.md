@@ -15,3 +15,11 @@ hardware it will run on. Each PIU is profiled once per hardware class.
 | Peak heap | bytes |
 | Code size | bytes |
 | Key / ciphertext / signature size | bytes |
+
+## Hardware classes
+
+| Class | Example |
+|:--|:--|
+| Server | x86-64, ≥ 16 cores |
+| Edge | ARMv8, 4 cores, ≤ 4 GB |
+| Embedded | Cortex-M4, ≤ 256 KB RAM |
