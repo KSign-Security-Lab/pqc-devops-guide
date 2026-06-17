@@ -29,3 +29,10 @@ hardware it will run on. Each PIU is profiled once per hardware class.
 Each operation runs in a warm loop for a fixed number of iterations after a
 warm-up phase. Stack is measured by stack painting, heap by an allocator
 hook. Results are stored per (PIU, hardware class, build flags).
+
+## Safety condition
+
+A deployment is considered safe when **A + B ≤ C**. Working meaning:
+A = baseline resource use of the application, B = added cost of the PIU,
+C = available capacity of the hardware class. Exact variable definitions are
+an open question.
