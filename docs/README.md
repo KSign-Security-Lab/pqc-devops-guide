@@ -12,5 +12,7 @@ each document states its own status at the top.
 | [Transition process](./process/transition.md) | draft |
 | [CI architecture](./ci/architecture.md) | draft |
 | [Pipeline-as-Code](./ci/pipeline-as-code.md) | draft |
+| [PIU profiling](./piu/profiling.md) | draft |
+| [Load prediction](./piu/load-prediction.md) | draft |
 
 More drafts will be listed here as they are started.
