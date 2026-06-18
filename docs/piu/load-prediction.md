@@ -15,3 +15,8 @@ the ratio of weights.
 
 Peak demand = per-operation cost × expected concurrent operations, using the
 p99 latency and peak memory figures rather than the median.
+
+## Worst Condition Resource Reservation (WCRR)
+
+On constrained devices memory for the worst case is reserved up front so a
+PQC operation can never fail for lack of memory at run time.
