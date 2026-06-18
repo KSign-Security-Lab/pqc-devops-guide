@@ -16,3 +16,6 @@ without rewriting the application code that uses them.
 
 **Provider** — A cryptographic library (OpenSSL, liboqs, ...) that performs
 operations behind the SDC API.
+
+**WCRR** — Worst Condition Resource Reservation: reserving the worst-case
+resources of an operation in advance.
