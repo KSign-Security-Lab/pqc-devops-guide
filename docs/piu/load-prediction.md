@@ -20,3 +20,5 @@ p99 latency and peak memory figures rather than the median.
 
 On constrained devices memory for the worst case is reserved up front so a
 PQC operation can never fail for lack of memory at run time.
+
+The predicted values feed B in the safety condition described in the [profiling draft](./profiling.md).
