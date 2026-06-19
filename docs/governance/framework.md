@@ -23,3 +23,5 @@ Decision:
 Consequences:
 Trace-IDs:
 ```
+
+Decisions reference the Trace-IDs of the evidence they rely on; see [evidence chaining](../evidence/chaining.md).
