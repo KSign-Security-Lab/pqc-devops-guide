@@ -23,3 +23,15 @@ forming a chain. Changing an old record breaks every later hash.
 `<repo>:<transition-id>:<stage>:<run>` — for example
 `payments-api:T-0042:C:2`. The Trace-ID is printed in CI logs and commit
 trailers so a reader can jump from code to evidence.
+
+## Example
+
+```json
+{
+  "trace_id": "payments-api:T-0042:V:1",
+  "identity": {"actor": "ci", "tool": "pqc-verify", "tool_version": "0.1"},
+  "context": {"commit": "3f2a9c1", "stage": "V", "inputs": "sha256:…"},
+  "status": {"result": "passed", "time": "…", "outputs": "sha256:…"},
+  "prev": "sha256:…"
+}
+```
