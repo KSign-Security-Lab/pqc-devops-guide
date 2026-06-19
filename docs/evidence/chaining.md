@@ -12,3 +12,8 @@ traced later: who changed what, in which context, with which result.
 | Identity | actor, tool, tool version |
 | Context | repository, commit, stage, inputs hash |
 | Status | result, timestamp, output hash |
+
+## Hash linking
+
+Each record stores the hash of the previous record of the same transition,
+forming a chain. Changing an old record breaks every later hash.
