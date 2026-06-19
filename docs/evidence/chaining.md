@@ -17,3 +17,9 @@ traced later: who changed what, in which context, with which result.
 
 Each record stores the hash of the previous record of the same transition,
 forming a chain. Changing an old record breaks every later hash.
+
+## Trace-ID
+
+`<repo>:<transition-id>:<stage>:<run>` — for example
+`payments-api:T-0042:C:2`. The Trace-ID is printed in CI logs and commit
+trailers so a reader can jump from code to evidence.
