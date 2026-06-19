@@ -14,5 +14,5 @@ each document states its own status at the top.
 | [Pipeline-as-Code](./ci/pipeline-as-code.md) | draft |
 | [PIU profiling](./piu/profiling.md) | draft |
 | [Load prediction](./piu/load-prediction.md) | draft |
-
-More drafts will be listed here as they are started.
+| [Evidence chaining](./evidence/chaining.md) | draft |
+| [Governance](./governance/framework.md) | draft |
