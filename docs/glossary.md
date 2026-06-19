@@ -19,3 +19,8 @@ operations behind the SDC API.
 
 **WCRR** — Worst Condition Resource Reservation: reserving the worst-case
 resources of an operation in advance.
+
+**I-C-S** — Identity-Context-Status, the three parts of an evidence record.
+
+**Trace-ID** — Identifier that links code changes, CI runs and evidence
+records of one transition.
