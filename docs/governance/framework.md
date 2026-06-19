@@ -12,3 +12,14 @@ off on the result.
 | Transition owner | Drives one transition end to end |
 | Security reviewer | Approves algorithm choices and exceptions |
 | Platform owner | Approves resource impact |
+
+## Decision records
+
+```markdown
+# D-<number>: <title>
+Status: proposed | accepted | superseded
+Context:
+Decision:
+Consequences:
+Trace-IDs:
+```
