@@ -4,3 +4,11 @@
 
 Governance decides which transitions happen, in which order, and who signs
 off on the result.
+
+## Roles
+
+| Role | Responsibility |
+|:--|:--|
+| Transition owner | Drives one transition end to end |
+| Security reviewer | Approves algorithm choices and exceptions |
+| Platform owner | Approves resource impact |
