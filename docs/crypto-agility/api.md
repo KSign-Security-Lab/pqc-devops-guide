@@ -46,8 +46,7 @@ caller can query sizes before allocating.
 
 ## Open questions
 
-- Should a provider be allowed to implement only part of an algorithm
-  (for example sign but not key generation)?
+- ~~Partial providers~~ — resolved: allowed; the next provider in the list fills the gap.
 - Do we need streaming hash in v0?
 - How are keys encoded so they move between providers?
 
