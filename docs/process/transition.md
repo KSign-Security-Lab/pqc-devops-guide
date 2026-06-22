@@ -29,7 +29,7 @@ Stage names below are placeholders until the team agrees on them.
 ## States
 
 ```text
-pending → running → passed → (next stage)
+pending → running → passed → next stage
                ↘ failed → rolled-back
 ```
 
