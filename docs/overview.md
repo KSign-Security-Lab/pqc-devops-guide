@@ -39,3 +39,11 @@ Not in scope:
 2. **CI integration** — where the transition runs and how it is triggered.
 3. **PIU and resources** — profiling and load prediction.
 4. **Trust and governance** — evidence and lifecycle decisions.
+
+## Draft roadmap
+
+| Quarter | Focus |
+|:--|:--|
+| Q2 | API, mapping rules, process stages |
+| Q3 | CI integration, first profiling runs |
+| Q4 | Evidence chain and governance pilot |
