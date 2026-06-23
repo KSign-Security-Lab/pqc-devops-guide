@@ -52,3 +52,9 @@ caller can query sizes before allocating.
 
 - Hybrid KEMs (classical + PQC) are **out of scope for v0**; revisit once the
   single-algorithm API is stable.
+
+## Key encodings
+
+Keys and signatures use one provider-independent encoding (raw for
+Ed25519/X25519, SEC1 for ECDSA, FIPS 203/204 for ML-KEM/ML-DSA) so key
+material moves between providers.
