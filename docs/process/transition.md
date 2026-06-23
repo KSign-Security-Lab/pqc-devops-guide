@@ -44,3 +44,5 @@ output of the last passed stage, and the failure record is kept as evidence.
 
 Each stage emits one evidence record on exit (pass or fail). The record format
 is defined in the evidence chaining draft.
+
+Only stage C modifies source code; every other stage is read-only on the repository.
