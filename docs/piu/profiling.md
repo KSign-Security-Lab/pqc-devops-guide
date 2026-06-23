@@ -22,7 +22,7 @@ hardware it will run on. Each PIU is profiled once per hardware class.
 |:--|:--|
 | Server | x86-64, ≥ 16 cores |
 | Edge | ARMv8, 4 cores, ≤ 4 GB |
-| Embedded | Cortex-M4, ≤ 256 KB RAM |
+| Embedded | Cortex-M4, ≤ 256 KB RAM (ML-DSA may not fit without WCRR) |
 
 ## Method
 
