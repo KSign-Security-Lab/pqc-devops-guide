@@ -47,7 +47,7 @@ caller can query sizes before allocating.
 ## Open questions
 
 - ~~Partial providers~~ — resolved: allowed; the next provider in the list fills the gap.
-- Do we need streaming hash in v0?
+- Streaming hash: deferred to v1.
 - How are keys encoded so they move between providers?
 
 - Hybrid KEMs (classical + PQC) are **out of scope for v0**; revisit once the
