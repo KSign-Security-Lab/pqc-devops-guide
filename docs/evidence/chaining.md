@@ -35,3 +35,5 @@ trailers so a reader can jump from code to evidence.
   "prev": "sha256:…"
 }
 ```
+
+One chain is kept per transition (one Trace-ID prefix); chains are not merged across transitions.
