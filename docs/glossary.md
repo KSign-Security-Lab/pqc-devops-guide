@@ -1,6 +1,6 @@
 # Glossary
 
-> Status: draft. Terms are added as the drafts need them.
+> Status: draft. Terms are added as the drafts need them and kept in order of first use.
 
 **PQC** — Post-quantum cryptography: algorithms believed to resist attacks by
 large-scale quantum computers (for example ML-KEM and ML-DSA).
