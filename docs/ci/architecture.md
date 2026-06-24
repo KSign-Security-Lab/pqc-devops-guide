@@ -23,3 +23,8 @@ past run can be reproduced.
 
 Only files changed since the merge base are scanned on push and pull
 request. A full scan runs nightly to catch rule updates.
+
+## Secrets
+
+Stage jobs need read access to the repository and write access to the
+evidence store only. No signing keys are available to CI jobs.
