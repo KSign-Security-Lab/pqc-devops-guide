@@ -47,3 +47,9 @@ Not in scope:
 | Q2 | API, mapping rules, process stages |
 | Q3 | CI integration, first profiling runs |
 | Q4 | Evidence chain and governance pilot |
+
+## Known inconsistencies
+
+- Process, CI and evidence drafts use different stage labels.
+- Evidence record fields are not yet referenced by the CI draft.
+- The roadmap assumes one implementation team; Core is not set up yet.
