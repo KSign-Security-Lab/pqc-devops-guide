@@ -25,3 +25,8 @@ Trace-IDs:
 ```
 
 Decisions reference the Trace-IDs of the evidence they rely on; see [evidence chaining](../evidence/chaining.md).
+
+## Exceptions
+
+A transition that cannot meet the safety condition may proceed only with a
+decision record approved by the security reviewer and the platform owner.
