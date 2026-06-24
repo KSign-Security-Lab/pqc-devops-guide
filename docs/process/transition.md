@@ -24,7 +24,7 @@ Stage names below are placeholders until the team agrees on them.
 | R | Inventory, policy | Ordered change list |
 | C | Change list | Patch set |
 | A | Patch set | Build artefacts |
-| V | Artefacts, PIU limits | Verification report |
+| V | Artefacts, PIU limits | Verification report (I-C-S record) |
 
 ## States
 
