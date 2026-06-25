@@ -1,6 +1,6 @@
 # Draft documents
 
-Working drafts for the PQC DevOps transition guide (see the [overview](./overview.md)). Nothing here is final;
+Working drafts for the PQC DevOps transition guide (see the [overview](./overview.md)). **Superseded by [D-0001](./decisions/0001-issue-tracked-specifications.md).** Nothing here is final;
 each document states its own status at the top.
 
 | Document | Status |
