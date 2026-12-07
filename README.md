@@ -10,10 +10,6 @@
 
 **The design and specification hub for DevOps-driven post-quantum cryptography (PQC) transition.** This repository defines the target architecture, interface contracts, transition process, performance criteria, and evidence model that the implementation should follow.
 
-> **Demo repository:** this repository illustrates how the project would look as it evolves. Commit dates in its history are simulated and do not record when the work was actually done.
-
-> **Project stage:** Specification and architecture design. The deliverables below are tracked work items, **not completed or released specifications**.
-
 <p align="center">
   <a href="#architecture">Architecture</a> ·
   <a href="#specification-tracks">Specifications</a> ·
