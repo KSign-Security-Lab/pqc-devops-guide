@@ -86,6 +86,12 @@ This repository does not yet contain published specification files. Runnable cod
 - [NIST Post-Quantum Cryptography project](https://csrc.nist.gov/projects/post-quantum-cryptography/) — external standards background, **not** a claim of conformance or certification.
 - [Core implementation repository](https://github.com/KSign-Security-Lab/pqc-devops-core) · [Guide issue tracker](https://github.com/KSign-Security-Lab/pqc-devops-guide/issues)
 
+## Acknowledgement
+
+This work was supported by Institute of Information & communications Technology Planning & Evaluation (IITP) grant funded by the Korea government (MSIT) (No. RS-2026-25528270, DevOps-based Post Quantum Cryptography Switching Automation Technology and Open Platform Technology).
+
+본 연구성과는 과학기술정보통신부・정보통신기획평가원의 '범국가양자내성암호전환핵심기술개발' 사업(No. RS-2026-25528270, DevOps 기반 양자내성암호 전환 자동화 기술 및 오픈플랫폼 개발)으로 수행한 결과입니다.
+
 ---
 
 <sub>Maintained by **KSign Security Lab** · Licensed under <a href="./LICENSE">Apache License 2.0</a>.</sub>
